@@ -75,6 +75,8 @@ jobs:
           fi
           # Refresh the "Latest insights" block on the home page.
           python3 .github/scripts/latest_insights.py
+          # Keep the Doeth chat panel on every page, including pages just copied in.
+          python3 .github/scripts/add_doeth.py
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
